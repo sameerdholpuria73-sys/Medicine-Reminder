@@ -1,0 +1,6 @@
+{
+  "name": "MediReminder",
+  "description": "Smart medication reminder and schedule tracker with dose management, adherence history, and caregiver profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
